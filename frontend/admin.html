@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Railway Complaints</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+    
+    <nav class="navbar admin-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🚂</span>
+                <span class="logo-text">Admin Dashboard</span>
+            </div>
+            <a href="index.html" class="admin-link">← Back to Portal</a>
+        </div>
+    </nav>
+
+    <div class="admin-container">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">📊</div>
+                <div class="stat-content">
+                    <div class="stat-value" id="totalComplaints">0</div>
+                    <div class="stat-label">Total Complaints</div>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">⏳</div>
+                <div class="stat-content">
+                    <div class="stat-value" id="pendingComplaints">0</div>
+                    <div class="stat-label">Pending</div>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">✓</div>
+                <div class="stat-content">
+                    <div class="stat-value" id="resolvedComplaints">0</div>
+                    <div class="stat-label">Resolved</div>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">📈</div>
+                <div class="stat-content">
+                    <div class="stat-value" id="resolutionRate">0%</div>
+                    <div class="stat-label">Resolution Rate</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-card">
+            <div class="table-header">
+                <h2>All Complaints</h2>
+                <button class="btn btn-primary btn-sm" id="refreshBtn">
+                    <span>🔄 Refresh</span>
+                </button>
+            </div>
+
+            <div class="table-filters">
+                <input type="text" id="searchInput" placeholder="Search complaints..." class="search-input">
+                <select id="categoryFilter" class="filter-select">
+                    <option value="">All Categories</option>
+                    <option value="Cleanliness">Cleanliness</option>
+                    <option value="Safety">Safety</option>
+                    <option value="Staff Behavior">Staff Behavior</option>
+                    <option value="Facilities">Facilities</option>
+                    <option value="Timing">Timing</option>
+                    <option value="Ticketing">Ticketing</option>
+                    <option value="Other">Other</option>
+                </select>
+                <select id="statusFilter" class="filter-select">
+                    <option value="">All Status</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Resolved">Resolved</option>
+                </select>
+            </div>
+
+            <div class="table-container">
+                <table class="complaints-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>User</th>
+                            <th>Category</th>
+                            <th>Complaint</th>
+                            <th>Timestamp</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="complaintsTableBody">
+                        <tr>
+                            <td colspan="6" class="empty-state">
+                                <div class="loader"></div>
+                                <p>Loading complaints...</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 Railway Complaint Portal - Admin Dashboard</p>
+    </footer>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

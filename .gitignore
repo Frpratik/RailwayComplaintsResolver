@@ -1,0 +1,79 @@
+# --- Python / FastAPI ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.log
+*.db
+*.sqlite3
+*.sqlite
+*.egg-info/
+*.pytest_cache/
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+
+# --- FastAPI specific ---
+# compiled bytecode and temporary files
+*.pid
+*.pyc
+*.pyo
+*.pyd
+
+# coverage and testing
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.pytest_cache/
+.cache/
+coverage.xml
+
+# VSCode and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.parcel-cache/
+frontend/.next/
+frontend/.nuxt/
+frontend/.vite/
+frontend/package-lock.json
+frontend/yarn.lock
+
+# --- Logs ---
+logs/
+*.log
+*.out
+*.err
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+
+# --- Backups ---
+*.bak
+*.tmp
+*.old
+
+# --- Deployment ---
+*.pem
+*.crt
+*.key
+*.tar.gz
+*.zip
+
+# --- Misc ---
+# Ignore test data or temporary uploads
+uploads/
+tmp/
+temp/
